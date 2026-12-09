@@ -5,7 +5,7 @@
 ## Mardi
 - 08h - 10h : Cours de RO
 - 14h - 16h : Exercices sur le cours de RO
-## Mercredi
+## Merrei
 - 08h - 10h : Cours de Math 3
 - 14h - 16h : Exercices sur le cours de Math 3
 ## Jeudi 
